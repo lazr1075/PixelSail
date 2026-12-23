@@ -1,8 +1,9 @@
 # PixelSail · 轻图
 
-把一批照片压到每张 200 KB 以内，或把一张照片裁成 295 × 413 像素。PixelSail 在本机浏览器里完成压缩、裁剪和格式转换，图片不会上传，原文件也不会被覆盖。
-
 **只需一个文件**　[PixelSail.html](./PixelSail.html) · 无需安装 · 可离线使用
+**下载工具**：[右键 → 链接另存为，保存 PixelSail.html](https://raw.githubusercontent.com/lazr1075/PixelSail/main/PixelSail.html)
+
+把一批照片压到每张 200 KB 以内，或把一张照片裁成 295 × 413 像素。PixelSail 在本机浏览器里完成压缩、裁剪和格式转换，图片不会上传，原文件也不会被覆盖。
 
 ![PixelSail 主界面，图片旁有裁剪按钮，右侧可设置大小上限、尺寸和导出格式](./PixelSail-controls.png)
 
